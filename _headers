@@ -3,3 +3,15 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+/
+  Cache-Control: no-cache
+
+/contact-config.json
+  Cache-Control: no-store
+
+/raku-config.json
+  Cache-Control: no-store
+
+/listings/feed.json
+  Cache-Control: no-store
